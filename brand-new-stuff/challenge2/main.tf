@@ -2,15 +2,6 @@ provider "aws" {
   region = "us-east-2"
 }
 
-// Need 2 ec2 instances 
-
-/*
-- 2 ec2 instances 
-- web server instance needs a fixed ip 
-- need a security group for the web server that allows for ports 80 and 443
-
-*/
-
 variable "ingressrules" {
   type = list(number)
   default = [ 80, 443 ]
